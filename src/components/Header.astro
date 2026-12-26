@@ -100,18 +100,6 @@ const localizedHomeUrl = isNotFound
     </a>
     <a
       class={`text-xs font-semibold uppercase tracking-wider px-3.5 py-2 rounded-lg transition-all flex items-center gap-2 ${
-        isActive("/banners/")
-          ? "bg-indigo-500/15 text-indigo-300 border border-indigo-500/30 shadow-[0_0_12px_rgba(99,102,241,0.2)] font-bold"
-          : "text-slate-400 hover:text-white hover:bg-white/[0.04] border border-transparent"
-      }`}
-      href={currentLocale === defaultLocale ? "/banners/" : "/es/banners/"}
-      aria-current={isActive("/banners/") || isActive("/es/banners/") ? "page" : undefined}
-    >
-      {isActive("/banners/") && <span class="size-1.5 rounded-full bg-indigo-400 shadow-[0_0_8px_#818cf8]" aria-hidden="true"></span>}
-      {t.nav.currentBanners}
-    </a>
-    <a
-      class={`text-xs font-semibold uppercase tracking-wider px-3.5 py-2 rounded-lg transition-all flex items-center gap-2 ${
         isActive("/guides/")
           ? "bg-indigo-500/15 text-indigo-300 border border-indigo-500/30 shadow-[0_0_12px_rgba(99,102,241,0.2)] font-bold"
           : "text-slate-400 hover:text-white hover:bg-white/[0.04] border border-transparent"
@@ -231,18 +219,6 @@ const localizedHomeUrl = isNotFound
     >
       <span>{t.nav.blog}</span>
       {isActive("/blog") || isActive("/es/blog") ? <span class="size-1.5 rounded-full bg-indigo-400 shadow-[0_0_8px_#818cf8]" aria-hidden="true"></span> : null}
-    </a>
-    <a
-      class={`mobile-nav-link text-base font-bold py-3.5 px-4 rounded-xl transition-all flex items-center justify-between ${
-        isActive("/banners/")
-          ? "text-indigo-300 bg-indigo-500/15 border border-indigo-500/30 font-bold"
-          : "text-slate-300 hover:bg-white/5 border border-transparent"
-      }`}
-      href={currentLocale === defaultLocale ? "/banners/" : "/es/banners/"}
-      tabindex="0"
-    >
-      <span>{t.nav.currentBanners}</span>
-      {isActive("/banners/") && <span class="size-1.5 rounded-full bg-indigo-400 shadow-[0_0_8px_#818cf8]" aria-hidden="true"></span>}
     </a>
     <a
       class={`mobile-nav-link text-base font-bold py-3.5 px-4 rounded-xl transition-all flex items-center justify-between ${

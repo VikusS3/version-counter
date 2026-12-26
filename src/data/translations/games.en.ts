@@ -18,16 +18,16 @@ export const gamesTranslations: Record<string, GameTranslation> = {
   "wuthering-waves": {
     nombre: "Wuthering Waves New Version Countdown",
     descripcion:
-      "Wuthering Waves 4.0 Countdown for all region like America, Europe, Asia. Wuthering Banner Countdown, Patch Notes, and more.",
-    slogan_desc: "Sentinel Hsin is now available, new characters, and more.",
-    patch_notes_description: "Latest patch notes for Wuthering Waves 3.8",
+      "Wuthering Waves 4.1 Countdown for all region like America, Europe, Asia. Wuthering Banner Countdown, Patch Notes, and more.",
+    slogan_desc: "New Federation is now available, new characters, and more.",
+    patch_notes_description: "Latest patch notes for Wuthering Waves 4.0",
   },
   "honkai-star-rail": {
     nombre: "Honkai Star Rail New Version Countdown",
     descripcion:
-      "Honkai Star Rail 4.8 Countdown for all region like America, Europe, Asia. Honkai Banner Countdown, Patch Notes, and more.",
-    slogan_desc: "EON Aha is now available, new characters, and more.",
-    patch_notes_description: "Latest patch notes for Honkai Star Rail 4.7",
+      "Honkai Star Rail 5.0 Countdown for all region like America, Europe, Asia. Honkai Banner Countdown, Patch Notes, and more.",
+    slogan_desc: "HSR x ZZZ Collab is now available, new characters, and more.",
+    patch_notes_description: "Latest patch notes for Honkai Star Rail 4.8",
   },
   "zenless-zone-zero": {
     nombre: "Zenless Zone Zero New Version Countdown",
@@ -46,9 +46,9 @@ export const gamesTranslations: Record<string, GameTranslation> = {
   "neverness-to-everness": {
     nombre: "Neverness to Everness New Version Countdown",
     descripcion:
-      "Neverness to Everness 1.6 Countdown for all region like America, Europe, Asia. Neverness Banner Countdown, Patch Notes, and more.",
+      "Neverness to Everness 2.0 Countdown for all region like America, Europe, Asia. Neverness Banner Countdown, Patch Notes, and more.",
     slogan_desc:
-      "Neverness to Everness 1.5 is now available, new characters, and more.",
-    patch_notes_description: "Latest patch notes for Neverness to Everness 1.5",
+      "Neverness to Everness 1.6 is now available, new characters, and more.",
+    patch_notes_description: "Latest patch notes for Neverness to Everness 1.6",
   },
 };

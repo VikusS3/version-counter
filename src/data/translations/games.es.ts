@@ -18,19 +18,20 @@ export const gamesTranslations: Record<string, GameTranslation> = {
   "wuthering-waves": {
     nombre: "Cuenta Regresiva Nueva Versión Wuthering Waves",
     descripcion:
-      "Cuenta regresiva Wuthering Waves 4.0 para todas las regiones como América, Europa, Asia. Cuenta regresiva de banners, notas del parche y más.",
+      "Cuenta regresiva Wuthering Waves 4.1 para todas las regiones como América, Europa, Asia. Cuenta regresiva de banners, notas del parche y más.",
     slogan_desc:
-      "La sentinela Hsin está ahora disponible, nuevos personajes y más.",
+      "La Nueva Federacion esta disponible, nuevos personajes y más.",
     patch_notes_description:
-      "Últimas notas del parche para Wuthering Waves 3.8",
+      "Últimas notas del parche para Wuthering Waves 4.0",
   },
   "honkai-star-rail": {
     nombre: "Cuenta Regresiva Nueva Versión Honkai Star Rail",
     descripcion:
-      "Cuenta regresiva Honkai Star Rail 4.8 para todas las regiones como América, Europa, Asia. Cuenta regresiva de banners, notas del parche y más.",
-    slogan_desc: "EON Aha está ahora disponible, nuevos personajes y más.",
+      "Cuenta regresiva Honkai Star Rail 5.0 para todas las regiones como América, Europa, Asia. Cuenta regresiva de banners, notas del parche y más.",
+    slogan_desc:
+      "HSR x ZZZ Collab está ahora disponible, nuevos personajes y más.",
     patch_notes_description:
-      "Últimas notas del parche para Honkai Star Rail 4.7",
+      "Últimas notas del parche para Honkai Star Rail 4.8",
   },
   "zenless-zone-zero": {
     nombre: "Cuenta Regresiva Nueva Versión Zenless Zone Zero",
@@ -51,10 +52,10 @@ export const gamesTranslations: Record<string, GameTranslation> = {
   "neverness-to-everness": {
     nombre: "Cuenta Regresiva Nueva Versión Neverness to Everness",
     descripcion:
-      "Cuenta regresiva Neverness to Everness 1.6 para todas las regiones como América, Europa, Asia. Cuenta regresiva de banners, notas del parche y más.",
+      "Cuenta regresiva Neverness to Everness 2.0 para todas las regiones como América, Europa, Asia. Cuenta regresiva de banners, notas del parche y más.",
     slogan_desc:
-      "La versión 1.5 de Neverness to Everness ya está disponible, nuevos personajes y más.",
+      "La versión 1.6 de Neverness to Everness ya está disponible, nuevos personajes y más.",
     patch_notes_description:
-      "Últimas notas del parche para Neverness to Everness 1.5",
+      "Últimas notas del parche para Neverness to Everness 1.6",
   },
 };
